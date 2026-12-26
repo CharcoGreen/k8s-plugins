@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# JetBrains / IntelliJ
+.idea/
+*.iml
+out/
+
+# Agents documentation
+AGENTS.md
+
+# Local scripts
+/OutThebox/
